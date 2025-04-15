@@ -1,3 +1,4 @@
+* 디텍토리 생성(터미널 이용)
 ```bash
 import pickle
 import numpy as np
@@ -20,8 +21,8 @@ from utils import plot_confusion_matrix
 random_state = 42
 classnames = ['Triclinic', 'Monoclinic', 'Orthorombic', 'Tetragonal', 'Trigonal', 'Hexagonal', 'Cubic']
 ```
-*디텍토리 생성(터미널 이용)
 
+* 디텍토리에 utils 폴더 생성 후 matrix 호출하기(error)
 ```bash
 ImportError                               Traceback (most recent call last)
 Cell In[6], line 17
@@ -33,6 +34,6 @@ Cell In[6], line 17
 
 ImportError: cannot import name 'plot_confusion_matrix' from 'utils' (C:\Users\khane\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\utils\__init__.py)
 ```
-* 디텍토리 내에 utils 폴더 생성 후 matrix 호출하기
+
 
 
