@@ -1,4 +1,4 @@
-! pip install numpy
+`! pip install numpy
 ! pip install matplotlib
 ! pip install pandas
 ! pip install scikit-Learn
@@ -6,4 +6,4 @@
 ! pip install utils
 
 import os
-print(os.getcwd())
+print(os.getcwd())`
