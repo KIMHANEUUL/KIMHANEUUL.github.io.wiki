@@ -1,5 +1,6 @@
 # 하늘
 ## Adaptively driven X-ray diffraction guided by machine learning for autonomous phase identification
+***
 * Adaptive XRD approach
 ![스크린샷 2025-04-13 195513](https://github.com/user-attachments/assets/46b77959-ab41-48c3-8211-11cd653914eb)
 1. 10도에서 60도의 회절 각도 사이에서 빠르게 초기 스캔한 샘플의 전체 회절 패턴을 측정하여, 잠재적인 결정 구조를 나타내는 피크 데이터를 미리 학습된 ML 모델에게 보내 분석하도록 한다.
@@ -11,7 +12,7 @@
 3. 120도에서 140도 사이 F1점수가 감소 하는데 이는 두 가지 효과에 의해 발생한다. (1)피크가 덜 강해짐에 따라 더 높은 각도에서 신호 대 잡음 비율이 감소 (2)변형률과 작은 입자 크기와 관련된 아티팩트가 더 높은 각도에서 피크의 위치와 너비에 더 큰 변화를 일으킴.
 4. 이러한 방식은 피크가 더 명확하게 구별되는 영역에 더 큰 가중치를 부여한다. 
 5. 전체 측정 시간을 최소한으로 유지하기 위해 XRD의 예측 신뢰도가 낮을 때만 스캔해야한다. 예측 신뢰도가 50%를 초과하거나 최대 각도가 140도에 도달할 때까지 + n10도를 반복적으로 확장하여 스캔한다.(파란색 별 : 평균적으로 최대 106도 각도만 샘플링 되어 측정 시간을 보존하는 것으로 이해해볼 수 있다. )
-
+***
 * Performance of adaptive XRD on experimental mixtures
 ![image](https://github.com/user-attachments/assets/76e3f68d-5b07-4216-bbcd-a2ea8b013c10)
 
